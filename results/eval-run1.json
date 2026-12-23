@@ -1,0 +1,202 @@
+{
+ "cases": 20,
+ "fields_present": 107,
+ "fields_missing": 8,
+ "field_accuracy": 0.953,
+ "raw_model_accuracy": 0.963,
+ "gap_precision": 0.8,
+ "gap_recall": 1.0,
+ "wrong_but_supported": [
+  {
+   "case": "PA-1001",
+   "field": "test_condition",
+   "value": "at rest, sitting, checked twice over 5 minutes",
+   "why": ""
+  },
+  {
+   "case": "PA-1003",
+   "field": "test_condition",
+   "value": "at rest",
+   "why": ""
+  },
+  {
+   "case": "PA-1005",
+   "field": "positioning_need",
+   "value": "His wife cannot raise him in their bed and he slides down.",
+   "why": ""
+  }
+ ],
+ "rejected_and_wrong": [],
+ "rejected_but_right": [
+  {
+   "case": "PA-1006",
+   "field": "lower_devices",
+   "value": "falls with the rollator (3 falls in October) and cannot walk more than 10 feet. Upper arm strength 3/5 with marked fatigue, so she cannot self-propel a manual chair more than a few feet; no caregiver available during the day to push.",
+   "why": "The quoted text is not in the chart."
+  }
+ ],
+ "per_case": [
+  {
+   "case": "PA-1001",
+   "service": "oxygen",
+   "right": 6,
+   "of": 7,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1002",
+   "service": "oxygen",
+   "right": 6,
+   "of": 6,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1003",
+   "service": "oxygen",
+   "right": 6,
+   "of": 7,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1004",
+   "service": "hospital_bed",
+   "right": 5,
+   "of": 5,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1005",
+   "service": "hospital_bed",
+   "right": 3,
+   "of": 4,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1006",
+   "service": "power_wheelchair",
+   "right": 5,
+   "of": 6,
+   "gaps": 1,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1007",
+   "service": "power_wheelchair",
+   "right": 5,
+   "of": 5,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1008",
+   "service": "cpap",
+   "right": 6,
+   "of": 6,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1009",
+   "service": "cpap",
+   "right": 5,
+   "of": 5,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1010",
+   "service": "home_health_pt",
+   "right": 6,
+   "of": 6,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1011",
+   "service": "home_health_pt",
+   "right": 5,
+   "of": 5,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1012",
+   "service": "mri_lumbar",
+   "right": 5,
+   "of": 5,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1013",
+   "service": "mri_lumbar",
+   "right": 4,
+   "of": 4,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1014",
+   "service": "glp1",
+   "right": 5,
+   "of": 5,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1015",
+   "service": "glp1",
+   "right": 5,
+   "of": 5,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1016",
+   "service": "glp1",
+   "right": 4,
+   "of": 4,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1017",
+   "service": "wound",
+   "right": 6,
+   "of": 6,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1018",
+   "service": "wound",
+   "right": 5,
+   "of": 5,
+   "gaps": 1,
+   "expected_gaps": 1
+  },
+  {
+   "case": "PA-1019",
+   "service": "wound",
+   "right": 6,
+   "of": 6,
+   "gaps": 0,
+   "expected_gaps": 0
+  },
+  {
+   "case": "PA-1020",
+   "service": "mri_lumbar",
+   "right": 4,
+   "of": 5,
+   "gaps": 1,
+   "expected_gaps": 0
+  }
+ ],
+ "model": "gemini-flash-lite-latest",
+ "date": "2026-12-23"
+}

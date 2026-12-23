@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prior-auth drafter</title>
+<meta name="description" content="Drafts prior-authorization requests from home-visit notes, quotes the chart for every field, and leaves the decision to the clinician. Synthetic patients only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <div>
+      <strong>Prior-auth drafter</strong>
+      <span class="brand-sub">Home-visit notes in, a request ready for the clinician to sign out</span>
+    </div>
+  </div>
+  <nav class="views" aria-label="Views">
+    <button data-view="review" aria-current="page">Review queue</button>
+    <button data-view="results">Results</button>
+    <button data-view="try">Try a note</button>
+    <button data-view="about">How it works</button>
+  </nav>
+</header>
+<p class="synthetic">Every patient, clinician and ID on this page is made up. No real health information is used.</p>
+
+<main>
+  <section id="view-review" class="view">
+    <aside class="queue" aria-label="Requests waiting for review">
+      <h2 class="rail-title">Waiting for review <span id="queue-count"></span></h2>
+      <label class="queue-select-label" for="queue-select">Request</label>
+      <select id="queue-select" class="queue-select"></select>
+      <ol id="queue" class="queue-list"></ol>
+    </aside>
+    <div class="workspace" id="workspace"></div>
+  </section>
+
+  <section id="view-results" class="view" hidden></section>
+
+  <section id="view-try" class="view" hidden>
+    <div class="try">
+      <form id="try-form" class="sheet try-form">
+        <h2>Draft a request from your own note</h2>
+        <p class="lede">Paste a visit note. The page sends it with the same prompt to Gemini using a key you supply, then runs the same quote checks in your browser. Please don't paste real patient information.</p>
+        <label>Service
+          <select id="try-service"></select>
+        </label>
+        <label>Visit note
+          <textarea id="try-note" rows="10" required></textarea>
+        </label>
+        <label>Record lines <span class="hint">optional: problem list, labs, one per line</span>
+          <textarea id="try-record" rows="4"></textarea>
+        </label>
+        <label>Gemini API key <span class="hint">used for this request only, never stored or sent anywhere else</span>
+          <input id="try-key" type="password" autocomplete="off" spellcheck="false" required>
+        </label>
+        <div class="try-actions">
+          <button type="submit" class="btn btn-primary" id="try-go">Draft request</button>
+          <button type="button" class="btn btn-ghost" id="try-example">Fill with an example</button>
+          <span id="try-status" class="try-status" role="status"></span>
+        </div>
+      </form>
+      <div id="try-out" class="workspace"></div>
+    </div>
+  </section>
+
+  <section id="view-about" class="view" hidden>
+    <article class="sheet about">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Read the chart.</b> The visit note and the record lines (problem list, labs, prior studies) go to the model together with the checklist for the requested service.</li>
+        <li><b>Propose, with a quote.</b> For every field the model returns a value and the words in the chart it took the value from. If the chart doesn't say it, or says the requirement wasn't met, it leaves the field empty and says why.</li>
+        <li><b>Check the quote.</b> Code, not the model, confirms that the quote appears in the chart and that every number in the value appears in the quote. Anything that fails is marked for checking and is never shown as filled.</li>
+        <li><b>List what's missing.</b> Empty and failed fields become a list of questions for the clinician, before the request goes out instead of after a denial.</li>
+        <li><b>The clinician decides.</b> Each field is approved, edited or rejected. Every action is logged with the time and the before and after values, and the signed packet downloads with its log.</li>
+      </ol>
+      <h3>What the checks can't catch</h3>
+      <p>A real quote that the model read the wrong way passes the quote check. That is why every field still needs a clinician's approval, and why the Results page counts these cases separately.</p>
+      <h3>Limits</h3>
+      <p>The checklists are simplified versions written for this demo, not any payer's policy. Twenty hand-written cases are enough to find failure modes, not to claim a production accuracy. Code and cases: <a id="repo-link" href="https://github.com/Deepansh-Umar/prior-auth-drafter">github.com/Deepansh-Umar/prior-auth-drafter</a>.</p>
+    </article>
+  </section>
+</main>
+
+<template id="tpl-field">
+  <li class="field">
+    <div class="field-head">
+      <span class="field-label"></span>
+      <span class="mark"></span>
+    </div>
+    <div class="field-value"></div>
+    <button type="button" class="field-quote"></button>
+    <p class="field-why"></p>
+    <div class="field-edit" hidden>
+      <input type="text" class="edit-input" aria-label="Corrected value">
+      <button type="button" class="btn btn-sm btn-primary act-save">Save</button>
+      <button type="button" class="btn btn-sm btn-ghost act-cancel">Cancel</button>
+    </div>
+    <div class="field-actions">
+      <button type="button" class="btn btn-sm btn-approve act-approve">Approve</button>
+      <button type="button" class="btn btn-sm btn-ghost act-edit">Edit</button>
+      <button type="button" class="btn btn-sm btn-ghost act-reject">Reject</button>
+      <button type="button" class="btn btn-sm btn-ghost act-undo" hidden>Undo</button>
+    </div>
+  </li>
+</template>
+
+<script src="verify.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

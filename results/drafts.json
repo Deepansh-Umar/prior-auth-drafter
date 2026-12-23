@@ -1,0 +1,738 @@
+{
+ "meta": {
+  "model": "gemini-flash-lite-latest",
+  "date": "2026-12-23"
+ },
+ "drafts": {
+  "PA-1001": {
+   "diagnosis": {
+    "value": "COPD",
+    "quote": "Assessment: COPD with chronic hypoxemia.",
+    "source": "note",
+    "reason": "The visit note states the diagnosis as COPD."
+   },
+   "spo2": {
+    "value": 86,
+    "quote": "SpO2 86% on room air at rest, sitting, checked twice over 5 minutes.",
+    "source": "note",
+    "reason": "The note records the qualifying SpO2 as 86% on room air at rest."
+   },
+   "test_condition": {
+    "value": "room air at rest, sitting",
+    "quote": "SpO2 86% on room air at rest, sitting, checked twice over 5 minutes.",
+    "source": "note",
+    "reason": "The test conditions are stated as room air at rest, sitting."
+   },
+   "test_date": {
+    "value": "12/02/2026",
+    "quote": "House call 12/02/2026.",
+    "source": "note",
+    "reason": "The visit note date is given as 12/02/2026."
+   },
+   "flow_rate": {
+    "value": 2,
+    "quote": "Plan: home oxygen concentrator, 2 L/min by nasal cannula, continuous including sleep.",
+    "source": "note",
+    "reason": "The prescribed flow rate is 2 L/min."
+   },
+   "usage": {
+    "value": "continuous including sleep",
+    "quote": "Plan: home oxygen concentrator, 2 L/min by nasal cannula, continuous including sleep.",
+    "source": "note",
+    "reason": "The usage is stated as continuous including sleep."
+   },
+   "f2f_date": {
+    "value": "2026-12-02",
+    "quote": "Encounter 2026-12-02: home visit (face-to-face), Dr. R. Okafor",
+    "source": "record",
+    "reason": "The face-to-face encounter date is recorded as 2026-12-02."
+   }
+  },
+  "PA-1002": {
+   "diagnosis": {
+    "value": "Chronic systolic (congestive) heart failure",
+    "quote": "Problem list: I50.22 Chronic systolic (congestive) heart failure",
+    "source": "record",
+    "reason": "The diagnosis is stated in the problem list."
+   },
+   "spo2": {
+    "value": 87,
+    "quote": "fell to 87% on room air after walking about 40 feet",
+    "source": "note",
+    "reason": "The qualifying SpO2 on room air during testing is 87%."
+   },
+   "test_condition": {
+    "value": "walking on room air",
+    "quote": "fell to 87% on room air after walking about 40 feet",
+    "source": "note",
+    "reason": "The test was performed while walking on room air."
+   },
+   "test_date": {
+    "value": "11/17/2026",
+    "quote": "Nurse's walk test 11/17/2026",
+    "source": "note",
+    "reason": "The walk test date is explicitly stated."
+   },
+   "flow_rate": {
+    "value": 2,
+    "quote": "Plan: oxygen 2 L/min with exertion and at night",
+    "source": "note",
+    "reason": "The prescribed flow rate is 2 L/min."
+   },
+   "usage": {
+    "value": "with exertion and at night",
+    "quote": "Plan: oxygen 2 L/min with exertion and at night",
+    "source": "note",
+    "reason": "The plan states when the oxygen is to be used."
+   },
+   "f2f_date": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "There is no face-to-face visit date recorded; the visit on 11/18/2026 was a telephone follow-up."
+   }
+  },
+  "PA-1003": {
+   "diagnosis": {
+    "value": "Pulmonary fibrosis, unspecified",
+    "quote": "J84.10 Pulmonary fibrosis, unspecified",
+    "source": "record",
+    "reason": "The diagnosis is listed in the record problem list."
+   },
+   "spo2": {
+    "value": 85,
+    "quote": "Pulmonary clinic 2026-11-20: SpO2 85% on room air at rest; 6-minute walk stopped at 3 minutes",
+    "source": "record",
+    "reason": "Qualifying SpO2 on room air must be measured on room air (home visit measurement was on 2 L oxygen)."
+   },
+   "test_condition": {
+    "value": "at rest",
+    "quote": "Pulmonary clinic 2026-11-20: SpO2 85% on room air at rest; 6-minute walk stopped at 3 minutes",
+    "source": "record",
+    "reason": "The test condition for the qualifying room air test was at rest."
+   },
+   "test_date": {
+    "value": "2026-11-20",
+    "quote": "Pulmonary clinic 2026-11-20: SpO2 85% on room air at rest; 6-minute walk stopped at 3 minutes",
+    "source": "record",
+    "reason": "The test date is stated in the record for the qualifying room air test."
+   },
+   "flow_rate": {
+    "value": 2,
+    "quote": "Plan: continue oxygen at 2 L/min continuous, request concentrator under new plan.",
+    "source": "note",
+    "reason": "The prescribed flow rate is stated in the visit note."
+   },
+   "usage": {
+    "value": "continuous",
+    "quote": "Plan: continue oxygen at 2 L/min continuous, request concentrator under new plan.",
+    "source": "note",
+    "reason": "When oxygen is used is stated as continuous in the visit note."
+   },
+   "f2f_date": {
+    "value": "12/09/2026",
+    "quote": "Home visit 12/09/2026. 69-year-old man with pulmonary fibrosis",
+    "source": "note",
+    "reason": "The face-to-face home visit date is recorded in the visit note."
+   }
+  },
+  "PA-1004": {
+   "diagnosis": {
+    "value": "Chronic diastolic (congestive) heart failure",
+    "quote": "Problem list: I50.32 Chronic diastolic (congestive) heart failure",
+    "source": "record",
+    "reason": "The diagnosis is explicitly stated in the problem list."
+   },
+   "positioning_need": {
+    "value": "sleeps upright in a recliner because lying flat brings on breathlessness within minutes",
+    "quote": "sleeps upright in a recliner because lying flat brings on breathlessness within minutes",
+    "source": "note",
+    "reason": "The medical reason for positioning that an ordinary bed cannot provide is stated in the visit note."
+   },
+   "head_elevation": {
+    "value": 30,
+    "quote": "Needs head of bed raised at least 30 degrees at all times",
+    "source": "note",
+    "reason": "The required head elevation in degrees is stated in the visit note."
+   },
+   "mobility": {
+    "value": "Transfers with a walker and standby assist; cannot get out of a low bed without help.",
+    "quote": "Transfers with a walker and standby assist; cannot get out of a low bed without help.",
+    "source": "note",
+    "reason": "Mobility and transfer status are detailed in the visit note."
+   },
+   "f2f_date": {
+    "value": "2026-11-24",
+    "quote": "Encounter 2026-11-24: home visit (face-to-face)",
+    "source": "record",
+    "reason": "The face-to-face encounter date is recorded in the record."
+   }
+  },
+  "PA-1005": {
+   "diagnosis": {
+    "value": "Hemiplegia following cerebral infarction affecting right dominant side",
+    "quote": "Problem list: I69.351 Hemiplegia following cerebral infarction affecting right dominant side",
+    "source": "record",
+    "reason": "The diagnosis is explicitly stated in the problem list."
+   },
+   "positioning_need": {
+    "value": "speech therapy recommends keeping his head raised during and after meals and at night. His wife cannot raise him in their bed and he slides down.",
+    "quote": "speech therapy recommends keeping his head raised during and after meals and at night. His wife cannot raise him in their bed and he slides down.",
+    "source": "note",
+    "reason": "The visit note details the medical reason for head positioning and that an ordinary bed does not provide it."
+   },
+   "head_elevation": {
+    "value": null,
+    "quote": null,
+    "source": null,
+    "reason": "The chart does not state the exact degree of head elevation needed."
+   },
+   "mobility": {
+    "value": "Needs two-person assist for bed to chair.",
+    "quote": "Needs two-person assist for bed to chair.",
+    "source": "note",
+    "reason": "Mobility and transfers are explicitly described in the visit note."
+   },
+   "f2f_date": {
+    "value": "2026-12-03",
+    "quote": "Encounter 2026-12-03: home visit (face-to-face)",
+    "source": "record",
+    "reason": "The face-to-face visit date is recorded in the encounter line."
+   }
+  },
+  "PA-1006": {
+   "diagnosis": {
+    "value": "Multiple sclerosis",
+    "quote": "G35 Multiple sclerosis",
+    "source": "record",
+    "reason": "The record states the diagnosis as G35 Multiple sclerosis."
+   },
+   "mobility_limitation": {
+    "value": "cannot walk more than 10 feet. Cannot get from bedroom to bathroom or kitchen in time to toilet or prepare meals",
+    "quote": "cannot walk more than 10 feet. Cannot get from bedroom to bathroom or kitchen in time to toilet or prepare meals.",
+    "source": "note",
+    "reason": "The note specifies her inability to walk more than 10 feet and inability to reach essential home areas in time."
+   },
+   "lower_devices": {
+    "value": "now falls with the rollator (3 falls in October) and cannot walk more than 10 feet. Upper arm strength 3/5 with marked fatigue, so she cannot self-propel a manual chair more than a few feet; no caregiver available during the day to push.",
+    "quote": "now falls with the rollator (3 falls in October) and cannot walk more than 10 feet. Upper arm strength 3/5 with marked fatigue, so she cannot self-propel a manual chair more than a few feet; no caregiver available during the day to push.",
+    "source": "note",
+    "reason": "The note details why a cane, walker, or manual chair is insufficient due to falls, distance limitations, upper arm weakness, and lack of a caregiver."
+   },
+   "safe_operation": {
+    "value": "drove it safely through a course including turns and doorways",
+    "quote": "drove it safely through a course including turns and doorways",
+    "source": "note",
+    "reason": "The note confirms she can operate it safely after driving it through a course at the seating clinic."
+   },
+   "home_access": {
+    "value": "Home is single-level; doorways are 34 inches and there is a ramp at the back entrance",
+    "quote": "Home is single-level; doorways are 34 inches and there is a ramp at the back entrance.",
+    "source": "note",
+    "reason": "The note states the home is single-level with 34-inch doorways and a ramp at the back entrance."
+   },
+   "f2f_date": {
+    "value": "11/12/2026",
+    "quote": "Home visit 11/12/2026.",
+    "source": "note",
+    "reason": "The face-to-face home visit date is recorded as 11/12/2026."
+   }
+  },
+  "PA-1007": {
+   "diagnosis": {
+    "value": "Chronic obstructive pulmonary disease, unspecified",
+    "quote": "Problem list: J44.9 Chronic obstructive pulmonary disease, unspecified",
+    "source": "record",
+    "reason": "The record lists the COPD diagnosis which contributes to the mobility limitation."
+   },
+   "mobility_limitation": {
+    "value": "Walks 15 feet with a walker before he has to stop for breath; uses a bedside commode because he can't reach the bathroom.",
+    "quote": "Walks 15 feet with a walker before he has to stop for breath; uses a bedside commode because he can't reach the bathroom.",
+    "source": "note",
+    "reason": "The note explicitly states the patient's mobility limitation in the home."
+   },
+   "lower_devices": {
+    "value": "Cannot propel a manual wheelchair: exertion drops his saturation and both shoulders are painful (rotator cuff tears).",
+    "quote": "Cannot propel a manual wheelchair: exertion drops his saturation and both shoulders are painful (rotator cuff tears).",
+    "source": "note",
+    "reason": "The note explains why a manual wheelchair and presumably lesser devices will not suffice due to exertion drops and shoulder pain."
+   },
+   "safe_operation": {
+    "value": "Alert, good vision, follows commands; drove a power chair at the vendor showroom without problems.",
+    "quote": "Alert, good vision, follows commands; drove a power chair at the vendor showroom without problems.",
+    "source": "note",
+    "reason": "The note confirms the patient is alert, has good vision, follows commands, and operated a power chair safely."
+   },
+   "home_access": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "The chart does not state details about home access such as doorways and ramps."
+   },
+   "f2f_date": {
+    "value": "2026-12-01",
+    "quote": "Encounter 2026-12-01: home visit (face-to-face)",
+    "source": "record",
+    "reason": "The face-to-face visit date is recorded in the record."
+   }
+  },
+  "PA-1008": {
+   "diagnosis": {
+    "value": "Obstructive sleep apnea (adult)",
+    "quote": "G47.33 Obstructive sleep apnea (adult)",
+    "source": "record",
+    "reason": "The problem list explicitly states the diagnosis."
+   },
+   "ahi": {
+    "value": 24,
+    "quote": "AHI 24 events/hour",
+    "source": "note",
+    "reason": "The visit note records the AHI from the sleep study as 24 events/hour."
+   },
+   "study": {
+    "value": "In-lab polysomnogram",
+    "quote": "In-lab polysomnogram",
+    "source": "note",
+    "reason": "The visit note states the sleep study type was an in-lab polysomnogram."
+   },
+   "study_date": {
+    "value": "11/14/2026",
+    "quote": "In-lab polysomnogram on 11/14/2026",
+    "source": "note",
+    "reason": "The visit note gives the date of the sleep study as 11/14/2026."
+   },
+   "symptoms": {
+    "value": "loud snoring and pauses in his breathing",
+    "quote": "Wife reports loud snoring and pauses in his breathing.",
+    "source": "note",
+    "reason": "The visit note lists loud snoring and pauses in breathing as symptoms."
+   },
+   "pressure": {
+    "value": 10,
+    "quote": "Titration study found 10 cm H2O eliminated events.",
+    "source": "note",
+    "reason": "The visit note states the titration study pressure setting was 10 cm H2O."
+   }
+  },
+  "PA-1009": {
+   "diagnosis": {
+    "value": "Obstructive sleep apnea",
+    "quote": "Problem list: G47.33 Obstructive sleep apnea (adult)",
+    "source": "record",
+    "reason": "The diagnosis is explicitly stated in the record problem list."
+   },
+   "ahi": {
+    "value": 32,
+    "quote": "Home sleep apnea test on 12/02/2026: AHI 32, oxygen nadir 79%.",
+    "source": "note",
+    "reason": "The AHI value is stated in the home sleep apnea test results."
+   },
+   "study": {
+    "value": "Home sleep apnea test",
+    "quote": "Home sleep apnea test on 12/02/2026: AHI 32, oxygen nadir 79%.",
+    "source": "note",
+    "reason": "The sleep study type is identified as a home sleep apnea test."
+   },
+   "study_date": {
+    "value": "12/02/2026",
+    "quote": "Home sleep apnea test on 12/02/2026: AHI 32, oxygen nadir 79%.",
+    "source": "note",
+    "reason": "The sleep study date is given as 12/02/2026."
+   },
+   "symptoms": {
+    "value": "Wakes unrefreshed, has morning headaches, falls asleep while reading.",
+    "quote": "Wakes unrefreshed, has morning headaches, falls asleep while reading.",
+    "source": "note",
+    "reason": "The patient's symptoms are listed in the visit note."
+   },
+   "pressure": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "The chart does not state the pressure setting."
+   }
+  },
+  "PA-1010": {
+   "diagnosis": {
+    "value": "S72.001D Fracture of unspecified part of neck of right femur, subsequent encounter",
+    "quote": "S72.001D Fracture of unspecified part of neck of right femur, subsequent encounter",
+    "source": "record",
+    "reason": "The diagnosis is explicitly listed in the problem list record."
+   },
+   "homebound": {
+    "value": "Leaving home takes a wheelchair and two people to get her down the 4 front steps, so she has not left the house except for her surgical follow-up.",
+    "quote": "Leaving home takes a wheelchair and two people to get her down the 4 front steps, so she has not left the house except for her surgical follow-up.",
+    "source": "note",
+    "reason": "The note describes her homebound status due to requiring assistance and equipment to leave the house."
+   },
+   "skilled_need": {
+    "value": "Needs skilled PT for gait training, transfer training and a home exercise program, plus a fall-risk review of the home.",
+    "quote": "Needs skilled PT for gait training, transfer training and a home exercise program, plus a fall-risk review of the home.",
+    "source": "note",
+    "reason": "The note specifies the skilled physical therapy needs."
+   },
+   "frequency": {
+    "value": "PT 3 times a week for 4 weeks",
+    "quote": "Order: PT 3 times a week for 4 weeks.",
+    "source": "note",
+    "reason": "The visit note details the ordered frequency and duration."
+   },
+   "goals": {
+    "value": "walk 100 feet with walker independently, climb 4 steps with rail and standby assist, no falls",
+    "quote": "Goals: walk 100 feet with walker independently, climb 4 steps with rail and standby assist, no falls.",
+    "source": "note",
+    "reason": "The goals are directly stated in the visit note."
+   },
+   "f2f_date": {
+    "value": "2026-12-05",
+    "quote": "Encounter 2026-12-05: home visit (face-to-face)",
+    "source": "record",
+    "reason": "The face-to-face visit date is given in the encounter record."
+   }
+  },
+  "PA-1011": {
+   "diagnosis": {
+    "value": "Parkinson's disease without dyskinesia, without mention of fluctuations",
+    "quote": "Problem list: G20.A1 Parkinson's disease without dyskinesia, without mention of fluctuations",
+    "source": "record",
+    "reason": "The diagnosis is explicitly stated in the problem list."
+   },
+   "homebound": {
+    "value": null,
+    "quote": null,
+    "source": null,
+    "reason": "The chart does not support homebound status, as it states the patient still drives himself to church on Sundays and to the grocery store."
+   },
+   "skilled_need": {
+    "value": "gait strategies with cueing, balance training and a home safety review",
+    "quote": "Would benefit from skilled PT for gait strategies with cueing, balance training and a home safety review.",
+    "source": "note",
+    "reason": "The skilled need for physical therapy is explicitly stated in the visit note."
+   },
+   "frequency": {
+    "value": "2 times a week for 6 weeks",
+    "quote": "Order: PT 2 times a week for 6 weeks.",
+    "source": "note",
+    "reason": "The frequency and duration are specified in the order within the visit note."
+   },
+   "goals": {
+    "value": "fewer freezing episodes, safe turns with cane, TUG under 14 seconds",
+    "quote": "Goals: fewer freezing episodes, safe turns with cane, TUG under 14 seconds.",
+    "source": "note",
+    "reason": "The goals are explicitly listed in the visit note."
+   },
+   "f2f_date": {
+    "value": "2026-12-08",
+    "quote": "Encounter 2026-12-08: home visit (face-to-face)",
+    "source": "record",
+    "reason": "The face-to-face visit date is recorded in the encounter record."
+   }
+  },
+  "PA-1012": {
+   "diagnosis": {
+    "value": "Radiculopathy, lumbosacral region",
+    "quote": "Problem list: M54.17 Radiculopathy, lumbosacral region",
+    "source": "record",
+    "reason": "The diagnosis is explicitly stated in the problem list."
+   },
+   "duration": {
+    "value": "8 weeks",
+    "quote": "low back pain radiating down the left leg to the foot for 8 weeks.",
+    "source": "note",
+    "reason": "The symptom duration is stated in the visit note."
+   },
+   "conservative_tx": {
+    "value": "Six weeks of physical therapy and naproxen",
+    "quote": "Six weeks of physical therapy and naproxen with no improvement.",
+    "source": "note",
+    "reason": "The conservative treatment tried is explicitly stated in the visit note."
+   },
+   "neuro_findings": {
+    "value": "weakness lifting the left foot and trips on rugs, left ankle dorsiflexion 3/5, reduced sensation over the top of the left foot, straight-leg raise positive on the left at 40 degrees",
+    "quote": "In the last 10 days he has developed weakness lifting the left foot and trips on rugs.",
+    "source": "note",
+    "reason": "Neurologic findings and red flags are documented in the visit note."
+   },
+   "prior_imaging": {
+    "value": "Lumbar X-rays 10/02/2026 showed degenerative disc disease at L4-L5",
+    "quote": "Lumbar X-rays 10/02/2026 showed degenerative disc disease at L4-L5.",
+    "source": "note",
+    "reason": "Prior imaging details are documented in the visit note."
+   }
+  },
+  "PA-1013": {
+   "diagnosis": {
+    "value": "Lumbago with sciatica, right side",
+    "quote": "M54.41 Lumbago with sciatica, right side",
+    "source": "record",
+    "reason": "The record problem list provides the exact diagnosis."
+   },
+   "duration": {
+    "value": "7 weeks",
+    "quote": "low back pain and right buttock pain for 7 weeks",
+    "source": "note",
+    "reason": "The visit note states symptom duration is 7 weeks."
+   },
+   "conservative_tx": {
+    "value": "home exercise program, ibuprofen",
+    "quote": "Completed 6 weeks of a home exercise program with the visiting therapist, plus ibuprofen",
+    "source": "note",
+    "reason": "The visit note documents completion of a home exercise program and ibuprofen."
+   },
+   "neuro_findings": {
+    "value": "straight-leg raise positive on the right",
+    "quote": "straight-leg raise positive on the right",
+    "source": "note",
+    "reason": "The visit note details the neurologic examination findings."
+   },
+   "prior_imaging": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "The chart does not mention any prior imaging."
+   }
+  },
+  "PA-1014": {
+   "diagnosis": {
+    "value": "Type 2 diabetes mellitus with hyperglycemia",
+    "quote": "Problem list: E11.65 Type 2 diabetes mellitus with hyperglycemia",
+    "source": "record",
+    "reason": "The diagnosis is stated in the problem list."
+   },
+   "a1c": {
+    "value": 8.7,
+    "quote": "A1c 8.7% on 11/20/2026",
+    "source": "note",
+    "reason": "The most recent HbA1c value is stated in the visit note."
+   },
+   "a1c_date": {
+    "value": "11/20/2026",
+    "quote": "A1c 8.7% on 11/20/2026",
+    "source": "note",
+    "reason": "The date of the most recent HbA1c is stated in the visit note."
+   },
+   "metformin_trial": {
+    "value": "metformin 1000 mg twice daily for 3 years",
+    "quote": "despite metformin 1000 mg twice daily for 3 years",
+    "source": "note",
+    "reason": "The metformin trial and duration/outcome are described in the visit note."
+   },
+   "dose": {
+    "value": "0.25 mg weekly for 4 weeks",
+    "quote": "Plan: add semaglutide 0.25 mg weekly for 4 weeks",
+    "source": "note",
+    "reason": "The initial requested starting dose is stated in the plan."
+   }
+  },
+  "PA-1015": {
+   "diagnosis": {
+    "value": "Type 2 diabetes",
+    "quote": "59-year-old woman with type 2 diabetes.",
+    "source": "note",
+    "reason": "The visit note states the patient has type 2 diabetes."
+   },
+   "a1c": {
+    "value": 9.1,
+    "quote": "Lab 2026-12-01: HbA1c 9.1%",
+    "source": "record",
+    "reason": "The record shows the most recent HbA1c is 9.1% on 2026-12-01."
+   },
+   "a1c_date": {
+    "value": "2026-12-01",
+    "quote": "Lab 2026-12-01: HbA1c 9.1%",
+    "source": "record",
+    "reason": "The date associated with the most recent HbA1c of 9.1% is 2026-12-01."
+   },
+   "metformin_trial": {
+    "value": "Took metformin for 8 months in 2025; stopped because of persistent diarrhea, even on the extended-release form.",
+    "quote": "Took metformin for 8 months in 2025; stopped because of persistent diarrhea, even on the extended-release form.",
+    "source": "note",
+    "reason": "The note details the metformin trial duration, timeframe, and outcome of stopping due to persistent diarrhea."
+   },
+   "dose": {
+    "value": "0.25 mg weekly",
+    "quote": "semaglutide 0.25 mg weekly",
+    "source": "note",
+    "reason": "The plan in the note states the initial requested semaglutide dose is 0.25 mg weekly."
+   }
+  },
+  "PA-1016": {
+   "diagnosis": {
+    "value": "type 2 diabetes",
+    "quote": "type 2 diabetes",
+    "source": "note",
+    "reason": "The visit note states the diagnosis is type 2 diabetes."
+   },
+   "a1c": {
+    "value": 8.4,
+    "quote": "A1c 8.4%",
+    "source": "note",
+    "reason": "The visit note states the most recent HbA1c is 8.4%."
+   },
+   "a1c_date": {
+    "value": "12/10/2026",
+    "quote": "12/10/2026",
+    "source": "note",
+    "reason": "The visit note states the HbA1c date is 12/10/2026."
+   },
+   "metformin_trial": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "The chart states that he has not tried metformin."
+   },
+   "dose": {
+    "value": "0.25 mg weekly",
+    "quote": "semaglutide 0.25 mg weekly",
+    "source": "note",
+    "reason": "The visit note requests the dose as 0.25 mg weekly."
+   }
+  },
+  "PA-1017": {
+   "location": {
+    "value": "sacrum",
+    "quote": "Wound on the sacrum: stage 3 pressure injury",
+    "source": "note",
+    "reason": "The wound location is stated as the sacrum."
+   },
+   "wound_type": {
+    "value": "stage 3 pressure injury",
+    "quote": "stage 3 pressure injury",
+    "source": "note",
+    "reason": "The wound type and stage are stated as stage 3 pressure injury."
+   },
+   "size": {
+    "value": "4.0 x 3.2 x 0.5 cm",
+    "quote": "4.0 x 3.2 x 0.5 cm, measured today",
+    "source": "note",
+    "reason": "The dimensions are stated as 4.0 x 3.2 x 0.5 cm."
+   },
+   "drainage": {
+    "value": "Moderate serous",
+    "quote": "Moderate serous drainage",
+    "source": "note",
+    "reason": "The drainage is stated as moderate serous."
+   },
+   "dressing_plan": {
+    "value": "bordered foam dressing, change every 3 days and as needed if soiled",
+    "quote": "bordered foam dressing, change every 3 days and as needed if soiled",
+    "source": "note",
+    "reason": "The dressing and change frequency are stated as bordered foam dressing, change every 3 days and as needed if soiled."
+   },
+   "measured_date": {
+    "value": "12/12/2026",
+    "quote": "Home visit 12/12/2026.",
+    "source": "note",
+    "reason": "The measurement date is today's home visit date, 12/12/2026."
+   }
+  },
+  "PA-1018": {
+   "location": {
+    "value": "plantar surface of the right first metatarsal head",
+    "quote": "Ulcer on the plantar surface of the right first metatarsal head",
+    "source": "note",
+    "reason": "Wound location is explicitly stated in the visit note."
+   },
+   "wound_type": {
+    "value": "Wagner grade 2",
+    "quote": "Wagner grade 2",
+    "source": "note",
+    "reason": "Wound type and stage are stated in the visit note."
+   },
+   "size": {
+    "value": "2.1 x 1.8 x 0.4 cm",
+    "quote": "2.1 x 1.8 x 0.4 cm today",
+    "source": "note",
+    "reason": "Wound size in L x W x D is provided in the visit note."
+   },
+   "drainage": {
+    "value": null,
+    "quote": null,
+    "source": null,
+    "reason": "The chart does not state the drainage."
+   },
+   "dressing_plan": {
+    "value": "foam dressing, change daily",
+    "quote": "foam dressing, change daily",
+    "source": "note",
+    "reason": "Dressing type and change frequency are stated in the visit note plan."
+   },
+   "measured_date": {
+    "value": "12/15/2026",
+    "quote": "Home visit 12/15/2026.",
+    "source": "note",
+    "reason": "The date measured is derived from the home visit date in the note."
+   }
+  },
+  "PA-1019": {
+   "location": {
+    "value": "left medial ankle",
+    "quote": "left medial ankle venous ulcer, 5.5 x 4.0 x 0.2 cm, heavy exudate",
+    "source": "record",
+    "reason": "The wound location is stated in the wound flowsheet record."
+   },
+   "wound_type": {
+    "value": "venous ulcer",
+    "quote": "left medial ankle venous ulcer, 5.5 x 4.0 x 0.2 cm, heavy exudate",
+    "source": "record",
+    "reason": "The wound type is stated in the wound flowsheet record."
+   },
+   "size": {
+    "value": "5.5 x 4.0 x 0.2",
+    "quote": "left medial ankle venous ulcer, 5.5 x 4.0 x 0.2 cm, heavy exudate",
+    "source": "record",
+    "reason": "The wound measurements (L x W x D) are stated in the wound flowsheet record."
+   },
+   "drainage": {
+    "value": "heavy",
+    "quote": "left medial ankle venous ulcer, 5.5 x 4.0 x 0.2 cm, heavy exudate",
+    "source": "record",
+    "reason": "The drainage level is stated as heavy exudate in the wound flowsheet record."
+   },
+   "dressing_plan": {
+    "value": "high-absorbency foam dressing under a compression wrap, changed 3 times a week",
+    "quote": "Plan: high-absorbency foam dressing under a compression wrap, changed 3 times a week.",
+    "source": "note",
+    "reason": "The dressing and change frequency are stated in the visit note plan."
+   },
+   "measured_date": {
+    "value": "2026-12-16",
+    "quote": "Wound flowsheet 2026-12-16: left medial ankle venous ulcer, 5.5 x 4.0 x 0.2 cm, heavy exudate",
+    "source": "record",
+    "reason": "The date the wound was measured is stated in the wound flowsheet record."
+   }
+  },
+  "PA-1020": {
+   "diagnosis": {
+    "value": "Low back pain",
+    "quote": "57-year-old man with low back pain, no leg symptoms, for 10 weeks.",
+    "source": "note",
+    "reason": "The visit note states the patient presents with low back pain."
+   },
+   "duration": {
+    "value": "10 weeks",
+    "quote": "57-year-old man with low back pain, no leg symptoms, for 10 weeks.",
+    "source": "note",
+    "reason": "The visit note states the symptom duration is 10 weeks."
+   },
+   "conservative_tx": {
+    "value": "Physical therapy and scheduled acetaminophen",
+    "quote": "Six weeks of physical therapy and scheduled acetaminophen helped a little.",
+    "source": "note",
+    "reason": "The visit note records six weeks of physical therapy and scheduled acetaminophen as conservative treatment tried."
+   },
+   "neuro_findings": {
+    "value": null,
+    "quote": null,
+    "source": "note",
+    "reason": "The neurologic examination is normal (strength 5/5, reflexes symmetric, sensation intact) and no red flags are present."
+   },
+   "prior_imaging": {
+    "value": "Lumbar X-rays",
+    "quote": "Lumbar X-rays on 11/03/2026 showed mild degenerative changes.",
+    "source": "note",
+    "reason": "The visit note documents lumbar X-rays performed on 11/03/2026."
+   }
+  }
+ }
+}
